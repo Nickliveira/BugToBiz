@@ -59,3 +59,7 @@ Escrevi alguns testes unitários em `app/src/test`: um conjunto confere a leitur
 ## Observações
 
 As ideias marcadas ficam só na memória enquanto o app está aberto. Se fechar o app, a lista começa vazia de novo. Os negócios e problemas do catálogo são exemplos fictícios.
+
+## Recursos
+
+* [Design App Figma](https://www.figma.com/design/A2dMR6mhVIjK2BTMvDIpP0/BugToBiz-%25E2%2580%2594-Parcial?node-id=0-1&p=f&t=h2bzEzhzRythC9Ls-0)
