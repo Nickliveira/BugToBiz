@@ -1,7 +1,15 @@
+# Gradle e build
 .gradle/
 .kotlin/
-.idea/
-local.properties
 **/build/
+
+# IDE e sistema
+.idea/
 *.iml
 .DS_Store
+
+# Configurações locais (nunca versionar)
+local.properties
+secrets.properties
+*.keystore
+*.jks
